@@ -60,3 +60,80 @@ sin mantener un proceso de Node.js en ejecucion.
 
 Los fundamentos de JavaScript se documentaran
 progresivamente conforme avance la implementacion.
+
+## PASO 1 - Financial Dashboard UI
+
+### Arrow Functions
+
+Sintaxis alternativa para declarar funciones.
+No tienen su propio this y permiten retorno implicito
+cuando su cuerpo es una expresion.
+
+Aplicacion:
+Funciones renderSidebar, renderHeader, renderSummary
+y renderTransactions.
+
+### Parameters vs Arguments
+
+Los parametros son las variables declaradas en una funcion.
+Los argumentos son los valores proporcionados al invocarla.
+
+### Template Literals
+
+Cadenas delimitadas por backticks que permiten contenido
+multilinea e interpolacion de expresiones mediante ${}.
+
+Aplicacion:
+Generacion de plantillas HTML reutilizables.
+
+### Function Composition and Modularity
+
+Construccion de soluciones complejas mediante unidades
+pequenas con responsabilidades especificas.
+
+Aplicacion:
+main.js integra los componentes del dashboard.
+
+### DOM
+
+Representacion del documento HTML como un arbol de nodos
+que JavaScript puede consultar y modificar.
+
+Aplicacion:
+document.querySelector selecciona el contenedor principal.
+innerHTML permite insertar contenido HTML.
+
+Precaucion:
+No insertar datos externos sin tratamiento seguro mediante
+innerHTML, debido al riesgo de vulnerabilidades XSS.
+
+### Vanilla JavaScript vs React
+
+Vanilla JavaScript requiere gestionar directamente
+las actualizaciones del DOM.
+
+React permite describir declarativamente la interfaz
+en funcion de los datos y el estado.
+
+### CSS Grid vs Flexbox
+
+Grid permite organizar elementos en dos dimensiones.
+Flexbox organiza elementos principalmente en una dimension.
+
+### Design Tokens
+
+Valores reutilizables que centralizan decisiones visuales,
+como colores, dimensiones y bordes.
+
+Aplicacion:
+CSS Custom Properties declaradas en :root.
+
+### Interview Questions
+
+1. Que diferencia existe entre parametros y argumentos?
+2. Que diferencias existen entre arrow functions y funciones tradicionales?
+3. Que son los template literals?
+4. Que es el DOM?
+5. Que riesgos presenta innerHTML?
+6. Que diferencia existe entre Vanilla JavaScript y React?
+7. Que diferencia existe entre CSS Grid y Flexbox?
