@@ -137,3 +137,55 @@ CSS Custom Properties declaradas en :root.
 5. Que riesgos presenta innerHTML?
 6. Que diferencia existe entre Vanilla JavaScript y React?
 7. Que diferencia existe entre CSS Grid y Flexbox?
+
+## STEP 2 - Variables, Scope, Hoisting and TDZ
+
+### Variables and Scope
+
+- var: function scope, initialized with undefined.
+- let: block scope, supports reassignment.
+- const: block scope, prevents variable reassignment.
+- Lexical scope: accessibility based on declaration location.
+- Module scope: bindings available within an ES module.
+- Block scope: bindings available within a specific block.
+
+### Hoisting
+
+JavaScript establishes declaration bindings before executing
+the instructions of their scope.
+
+- var: initialized with undefined.
+- let and const: remain uninitialized until their declaration.
+- Function declarations: available before their textual declaration.
+- Function expressions: availability depends on their variable binding.
+
+### Temporal Dead Zone (TDZ)
+
+The period between entering a lexical scope and initializing
+a lexical binding. Accessing it produces a ReferenceError.
+
+### ReferenceError vs TypeError
+
+- ReferenceError: accessing an unavailable or uninitialized binding.
+- TypeError: performing an invalid operation on an existing value.
+
+### Interview questions
+
+1. What is the difference between var, let and const?
+2. What is lexical scope?
+3. What is hoisting?
+4. Do let and const have hoisting?
+5. What is the Temporal Dead Zone?
+6. Why can function declarations be called before declaration?
+7. Can arrow functions be called before initialization?
+8. What is the difference between ReferenceError and TypeError?
+
+### Practical implementation
+
+- src/core/transactionEngine.js
+- src/components/summary.js
+- scripts/hoisting-demo.js
+
+Validation command:
+
+    node scripts/hoisting-demo.js
